@@ -48,14 +48,17 @@ export function Contact() {
           <Link className="hover-signal" href="/giveaways">
             {giveawaysPage.label}
           </Link>
-          <a
-            className="hover-signal"
-            href={meta.linkedin}
-            target="_blank"
-            rel="noreferrer"
-          >
-            LinkedIn ↗
-          </a>
+          {meta.socials.map((social) => (
+            <a
+              key={social.label}
+              className="hover-signal"
+              href={social.href}
+              target="_blank"
+              rel="noreferrer"
+            >
+              {social.label} ↗
+            </a>
+          ))}
           <a
             className="hover-signal"
             href={`mailto:${meta.email}`}

@@ -14,7 +14,13 @@ export const meta = {
   since: 2018,
   email: "ashar.ashfaq2@gmail.com",
   phone: "+92 344 248 4597",
-  linkedin: "https://www.linkedin.com/in/ashar-siddiqui-795183113/",
+  /** Rendered in this order in the footer. */
+  socials: [
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/ashar-ashfaq/" },
+    { label: "YouTube", href: "https://www.youtube.com/@asharashfaque" },
+    { label: "Instagram", href: "https://www.instagram.com/techwithashar/" },
+    { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61596415273762" },
+  ],
   /**
    * The display type carries the craft, not the specialty — "AI engineer" is a
    * narrower identity than the CV supports. The specialty is stated in the
