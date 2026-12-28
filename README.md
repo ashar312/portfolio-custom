@@ -28,6 +28,7 @@ Updating it doesn't require touching any components.
 | --- | --- |
 | Name, role, summary, contact details, experience, skills | [src/lib/content.ts](src/lib/content.ts) |
 | Selected work | [selected-work.md](selected-work.md), then ask Claude to sync it into `content.ts` |
+| Giveaways page | `giveaways` in [src/lib/content.ts](src/lib/content.ts). For a download, put the file in `public/giveaways/` and set `file`. For a repo, set `href` |
 | Project screenshots | See [Adding real work images](#adding-real-work-images) |
 | Colours and fonts | [src/app/globals.css](src/app/globals.css) |
 

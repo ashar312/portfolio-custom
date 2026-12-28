@@ -203,3 +203,52 @@ export const experience = [
     note: "Led a ride-hailing app from concept to launch as the company's first product.",
   },
 ];
+
+/** Copy for the /giveaways page and the links that lead to it. */
+export const giveawaysPage = {
+  label: "Giveaways",
+  title: ["Free stuff,", "take it."],
+  intro:
+    "Skills, code and repos I build for my own work, shared so you can use them too. Download a zip or open the repo.",
+  back: "Back to home",
+  listLabel: "Everything so far",
+  download: "Download",
+  openRepo: "Open repo",
+};
+
+export type Giveaway = {
+  id: string;
+  title: string;
+  /** Short type tag, e.g. "Claude skill", "Starter repo". */
+  kind: string;
+  blurb: string;
+  /** One line on how to start using it. */
+  usage?: string;
+  tags: string[];
+} & (
+  | {
+      /** File name inside /public/giveaways. The build fails if it is missing. */
+      file: string;
+      href?: never;
+    }
+  | {
+      /** External link, e.g. a GitHub repo. */
+      href: string;
+      file?: never;
+    }
+);
+
+/** Rendered in this order on /giveaways. Add new items at the top. */
+export const giveaways: Giveaway[] = [
+  {
+    id: "color-combo",
+    title: "Color Combo",
+    kind: "Claude skill",
+    blurb:
+      "Picks a main, support and accent colour for a brand, website, post, outfit or room from 50 hand-picked sets. Gives you hex codes, contrast checks and a visual preview. Works in English, Urdu and Roman Urdu.",
+    usage:
+      "Unzip it into ~/.claude/skills, then ask Claude which colours go together. The preview script needs Node.js.",
+    tags: ["Colour", "Branding", "Design"],
+    file: "color-combo.zip",
+  },
+];

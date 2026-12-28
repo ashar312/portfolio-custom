@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Familjen_Grotesk, Instrument_Serif, Martian_Mono } from "next/font/google";
-import { PageLine } from "@/components/PageLine";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import { CanvasRoot } from "@/components/webgl/CanvasRoot";
 import { meta } from "@/lib/content";
@@ -45,7 +44,6 @@ export default function RootLayout({
       <body>
         <SmoothScroll>
           <CanvasRoot />
-          <PageLine />
           {children}
         </SmoothScroll>
         <div className="atmosphere" aria-hidden />

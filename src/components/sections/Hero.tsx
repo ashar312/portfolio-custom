@@ -1,6 +1,7 @@
+import Link from "next/link";
 import { HoverLetters } from "@/components/HoverLetters";
 import { Line, Reveal } from "@/components/Reveal";
-import { meta } from "@/lib/content";
+import { giveawaysPage, meta } from "@/lib/content";
 
 export function Hero() {
   return (
@@ -12,7 +13,7 @@ export function Hero() {
         <span className="label">
           {meta.name} / {meta.location}
         </span>
-        <nav className="label flex gap-6">
+        <nav className="label flex flex-wrap items-center justify-end gap-x-6 gap-y-4">
           <a className="hover-signal" href="#work">
             <HoverLetters text="Work" />
           </a>
@@ -22,6 +23,12 @@ export function Hero() {
           <a className="hover-signal" href="#contact">
             <HoverLetters text="Contact" />
           </a>
+          <Link
+            className="hover-signal border border-signal px-4 py-2 text-bone"
+            href="/giveaways"
+          >
+            <HoverLetters text={giveawaysPage.label} />
+          </Link>
         </nav>
       </div>
 

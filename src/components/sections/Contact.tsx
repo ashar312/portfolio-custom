@@ -1,5 +1,6 @@
+import Link from "next/link";
 import { Line, Reveal } from "@/components/Reveal";
-import { meta } from "@/lib/content";
+import { giveawaysPage, meta } from "@/lib/content";
 
 export function Contact() {
   return (
@@ -44,6 +45,9 @@ export function Contact() {
         </span>
 
         <nav className="label flex flex-wrap gap-8">
+          <Link className="hover-signal" href="/giveaways">
+            {giveawaysPage.label}
+          </Link>
           <a
             className="hover-signal"
             href={meta.linkedin}
